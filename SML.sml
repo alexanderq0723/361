@@ -156,7 +156,7 @@ factorial(0);
 (* 1 *)
 
 factorial(20);
-(* 2432902008176640000 *)
+(* overflow error *)
 
 factorial(1);
 (* 1 *)
@@ -442,6 +442,9 @@ label Tree4;
 
 label Expression;
 (* "+" *)
+
+label btempty;
+(* label_has_nil_argument *)
 
 lookup(Tree, 6);
 (* true *)
